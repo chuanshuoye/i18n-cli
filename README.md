@@ -1,3 +1,5 @@
+
+
 ## 安装
 
 ```bash
@@ -85,7 +87,7 @@ module.exports = {
   },
   // 自定义资源Key
   getKey: (item) => {
-    return item.id
+    return item.key ? item.key : item.id;
   },
 }
 ```
